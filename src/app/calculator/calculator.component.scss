@@ -1,0 +1,148 @@
+.calculator-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #3a467e 0%, #160b21 100%);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.calculator {
+  background: #1a1a1a;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  width: 100%;
+}
+
+.display {
+  background: #0a0a0a;
+  border-radius: 10px;
+  padding: 25px 20px;
+  margin-bottom: 20px;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.display-value {
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: 300;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  word-break: break-all;
+  text-align: right;
+  line-height: 1.2;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  user-select: none;
+
+  &:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.btn-number {
+  background: #2d2d2d;
+  color: #ffffff;
+
+  &:hover {
+    background: #3d3d3d;
+  }
+}
+
+.btn-operator {
+  background: #ff9500;
+  color: #ffffff;
+
+  &:hover {
+    background: #ffaa33;
+  }
+}
+
+.btn-secondary {
+  background: #505050;
+  color: #ffffff;
+  font-size: 1.2rem;
+
+  &:hover {
+    background: #606060;
+  }
+}
+
+.btn-equals {
+  background: #ff9500;
+  color: #ffffff;
+  grid-column: span 2;
+
+  &:hover {
+    background: #ffaa33;
+  }
+}
+
+.btn-zero {
+  grid-column: span 1;
+}
+
+// Responsive design
+@media (max-width: 480px) {
+  .calculator {
+    padding: 20px;
+  }
+
+  .display-value {
+    font-size: 2rem;
+  }
+
+  .btn {
+    font-size: 1.3rem;
+    padding: 18px;
+  }
+
+  .button-grid {
+    gap: 10px;
+  }
+}
+
+// Animation for button press
+@keyframes press {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.btn:active {
+  animation: press 0.1s ease;
+}
+

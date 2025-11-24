@@ -1,0 +1,20 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #3a467e 0%, #160b21 100%);
+  min-height: 100vh;
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
